@@ -25,19 +25,7 @@ The application must remain local-first over BLE and must not require a cloud ac
 
 ## Current execution rule
 
-Always inspect `PROJECT_STATUS.md` before starting work. Continue the first incomplete phase. Do not skip directly to later features because they appear more interesting.
-
-The expected initial sequence is:
-
-1. Import OpenJBD upstream baseline and preserve provenance.
-2. Confirm clean debug build and tests.
-3. Fix Android 16 edge-to-edge / system-bar overlap.
-4. Stabilize Monitor Mode.
-5. Add Korean localization.
-6. Build Maintenance Mode framework.
-7. Add calibration and writable configuration incrementally.
-8. Add backup / restore and diagnostics.
-9. Harden tests and release process.
+Read `PROJECT_STATUS.md` before starting work. It is the canonical list of shipped features, remaining work and test items. Pick the next task from its open items.
 
 ## Claude worktree policy
 
