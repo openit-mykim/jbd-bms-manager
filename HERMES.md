@@ -40,10 +40,8 @@ Hermes should:
 
 ## Current objective
 
-The app is released as `v0.1.1` (all five tabs and every Control maintenance
-section implemented, 311 unit tests). `PROJECT_STATUS.md` is the canonical
-list of features, remaining work (open issues) and test items; at the time of
-writing the next step is physical BMS validation (#23) per
+`PROJECT_STATUS.md` is the canonical source for the current release, features,
+remaining work (open issues) and test items. Physical BMS validation follows
 `docs/device-validation.md`.
 
 Upstream reference (the build materializes this pinned baseline plus the
